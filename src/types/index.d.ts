@@ -330,3 +330,9 @@ export type MarketData = {
   last_updated: string;
   tickers: Ticker[];
 };
+
+export type PriceChartData = {
+  prices: [number, number][];
+  market_caps: [number, number][];
+  total_volumes: [number, number][];
+};
